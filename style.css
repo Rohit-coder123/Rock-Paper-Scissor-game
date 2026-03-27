@@ -1,0 +1,71 @@
+*{
+    margin:0;
+    padding:0;
+
+}
+h1{
+    background-color:#081b31;
+    color:#fff;
+    height:5rem;
+    text-align:center;
+    line-height:5rem; /*this brings the text to vertically in center */
+}
+
+.choice{
+    height:200px;
+    width:200px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+.choice:hover{
+    background-color:#081b31;
+    cursor: pointer;
+}
+
+img{
+    height:165px;
+    width:165px;
+    object-fit:cover; /*To fit the image in the div properly*/ 
+    border-radius:50%; /*to make the image in circle*/
+}
+.choices{
+    display:flex; /*makes divs in horizontally align*/
+    justify-content:center; /*makes the divs in horizontally in center*/
+    align-items:center; /*makes items in center*/
+    gap:3rem;
+    margin-top:3rem;
+}
+.score-board{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:2rem;
+    margin-top:2rem;
+    gap:5rem;
+}
+#user-score,
+#comp-score{
+    font-size:3rem;
+}
+
+.msg-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:2rem;
+}
+
+#msg{
+    background-color:#081b31;
+    color:#fff;
+    height:2rem;
+    display:inline;
+    font-size:2rem;
+    line-height:2rem;
+    text-align:center;
+    padding:1rem;
+    border-radius:1rem;
+}
